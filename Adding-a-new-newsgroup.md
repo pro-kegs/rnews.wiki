@@ -44,3 +44,12 @@ SUCKNEWSRC
 ```
 
 proline setup:
+
+1. Use `addconf` to add a conference (In this case we're creating a new conference and a new group within the conference). network address is rnews-tedu@localhost, newsgroup is alt.flak. (this is only used for posting)
+
+2. edit the `$/etc/newsys` file so rnews batches know where to go
+```
+alt.flak=alt.flak
+#L tedu/flak 20
+```
+
