@@ -8,7 +8,10 @@ unix setup:
 NNTP_SERVER=flak.tedunangst.com
 NNTP_USER=
 NNTP_PASS=
+SUCK_FLAGS=-Z
 ```
+
+(-Z disables the XHDR NNTP command, which this particular server does not support.  In general it's not needed, though others might be.)
 
 * tedu/sucknewsrc
 
